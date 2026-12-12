@@ -1,0 +1,52 @@
+@font-face {
+    font-family: "Fraunces";
+    src: url("../fonts/Fraunces/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf");
+}
+
+:root {
+    h1 {font-size: 500%;}
+    h2 {font-size: 400%;}
+    h3 {font-size: 300%;}
+    h4 {font-size: 200%;}
+    h5 {font-size: 100%;}
+    h6 {font-size: 80%;}
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: "Fraunces";
+    overflow-x: hidden;
+    background: lightgreen;
+    color: #000;
+}
+
+#introh {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    & > div {
+        text-align: center;
+    }
+}
+
+blockquote.instagram-media {
+    display: inline-block;
+}
+
+.ig-cont {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 5%;
+}
+
+.spacedivs {
+    padding: 5% !important;
+    margin: 0;
+}
