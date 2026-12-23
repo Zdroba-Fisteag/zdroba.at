@@ -19,31 +19,19 @@ body {
     height: 100%;
     font-family: "Fraunces";
     overflow-x: hidden;
-    background: lightgreen;
+    background: #fff;
     color: #000;
 }
 
 #introh {
     width: 100vw;
-    height: 100vh;
+    height: 50vh;
     display: flex;
     justify-content: center;
     align-items: center;
     & > div {
         text-align: center;
     }
-}
-
-blockquote.instagram-media {
-    display: inline-block;
-}
-
-.ig-cont {
-    display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    flex-wrap: wrap;
-    gap: 5%;
 }
 
 .spacedivs {
