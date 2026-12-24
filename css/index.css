@@ -38,3 +38,17 @@ body {
     padding: 5% !important;
     margin: 0;
 }
+
+.card-footer {
+    height: 100%;
+}
+
+#mknp > .row > .card, #whoami .row > .card {
+    border: 0;
+    & .card-header {
+        border: 0;
+    }
+    & .card-footer {
+        border: 0;
+    }
+}
