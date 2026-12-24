@@ -16,7 +16,7 @@ Was sich neues im Code getan hat: <br>
     <li><kbd>./<b>index.css</b></kbd>:
         <ul>
             <li><kbd>.card-footer { height: 100%; }</kbd>, damit sich der Hintergrund über der ganzen <kbd>.card</kbd> ausstreckt und keine "weiße Lücken" (Whitespaces) hinterlässt.</li>
-            <li>Den <kbd>.card</kbd>-Elementen jeder Rahmen gelöscht, damit deren Design als flüssiger ankommt.</li>
+            <li>Den <kbd>.card</kbd>-Elementen wurde jeder Rahmen gelöscht, damit deren Design als flüssiger ankommt.</li>
         </ul>
     </li>
     <li><kbd>./<b>README.md</b></kbd>: Auf dem Stand vom 24.12.2026 gebracht und dementsprechend weitermodifiziert.</li>
