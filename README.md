@@ -4,7 +4,16 @@
 Herzlich willkommen zur Codebasis meiner persönlichen Website! Dieses auf <kbd>Github.com</kbd> gestellte Material zeigt den aktuellen Stand des Codes sowie alle commits und Änderungen, die sich bisher getan haben. Anschließend wurde von mir fleißig protokolliert.
 
 Was sich neues im Code getan hat: <br>
-#### 23 Dez. 2026
+### 24.12.2026
+
+<ul>
+    <li><kbd>./<b>index.html</b></kbd>: <kbd>#whoami</kbd> bekommt eine (BS6) Hintergrundfarbe und eine <kbd>.card > .row > .card*3</kbd>-Struktur.</li>
+    <li><kbd>./<b>README.md</b></kbd>: Auf dem Stand vom 24.12.2026 gebracht und dementsprechend weitermodifiziert.</li>
+</ul>
+
+<hr>
+
+### 23.12.2026
 <ul>
     <li><kbd>./<b>index.html</b></kbd>:
         <ul>
