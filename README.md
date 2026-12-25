@@ -4,6 +4,28 @@
 Herzlich willkommen zur Codebasis meiner persönlichen Website! Dieses auf <kbd>Github.com</kbd> gestellte Material zeigt den aktuellen Stand des Codes sowie alle commits und Änderungen, die sich bisher getan haben. Anschließend wurde von mir fleißig protokolliert.
 
 Was sich neues im Code getan hat: <br>
+
+### 25.12.2026
+
+<ul>
+    <li><kbd>./<b>index.html</b></kbd>:
+        <ul>
+            <li>Das <kbd>h1</kbd> beim <kbd>#introh</kbd> bekommt anhand einer <kbd>@media</kbd>-Query (siehe <kbd>./index.css</kbd>) verschiedene Textgrößen je nach Bildschrirmbreite.</li>
+            <li>Den <kbd>.card</kbd>-Elementen wird anstatt ein <kbd>sm:my-3</kbd> durch ein einfaches <kbd>my-3</kbd> zugewiesen. Es gab nämlich Probleme dabei, bei kleineren Displays ein vertikaler Abstand zwischen den <kbd>.card</kbd>-Elementen zuzuweisen, daher die Vereinfachung ins allgemeinere Abstand.</li>
+            <li>Das <kbd>#thebg</kbd>-<kbd>div</kbd> wird erstellt, der <kbd>.spacedivs</kbd>-Klasse zugewiesen und im Nachhinein Inhalt eingegeben und formatiert. Diese Sektion ist <b>derweil noch <span style="color: red;">NICHT</span> fertig</b>. (Stand: 25.12.2026)</li>
+        </ul>
+    </li>
+    <li><kbd>./<b>index.css</b></kbd>:
+        <ul>
+            <li>Es wurden zwei <kbd>@media</kbd>-Queries erstellt. Eines soll den kleineren und das andere den größeren Displays formatieren.</li>
+            <li>Beim <kbd>body</kbd> wurde die <kbd>hyphens: auto;</kbd>-Bedingung eingefügt, welche für Linienumbrüche bei Silbentrennung sorgt. Normalerweise kommt es zu keinen Umbrüchen in HTML-Dokumenten.</li>
+        </ul>
+    </li>
+    <li>
+        <kbd>./<b>README.md</b></kbd>: Auf dem Stand vom 25.12.2026 gebracht und dementsprechend weitermodifiziert.
+    </li>
+</ul>
+
 ### 24.12.2026
 
 <ul>
