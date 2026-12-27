@@ -5,6 +5,8 @@ Herzlich willkommen zur Codebasis meiner persönlichen Website! Dieses auf <kbd>
 
 Was sich neues im Code getan hat: <br>
 
+### 28.12.2026
+
 ### 27.12.2026
 
 <ul>
