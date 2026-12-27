@@ -5,6 +5,28 @@ Herzlich willkommen zur Codebasis meiner persönlichen Website! Dieses auf <kbd>
 
 Was sich neues im Code getan hat: <br>
 
+### 27.12.2026
+
+<ul>
+    <li><kbd>./<b>index.html</b></kbd>:
+        <ul>
+            <li><kbd>#thebg</kbd> neu umgestaltet.</li>
+            <li>Die <kbd>a</kbd>-Elemente vom <kbd>#mknp</kbd> bekamen bei einer Klassenzuweisung einen Schreibfehler, welcher jetzt erkannt und behoben wurde. Das Element funktioniert jetzt genau, wie es sollte.</li>
+            <li>Das <kbd>footer</kbd>-Element wurde erstellt, geschrieben und formatiert.</li>
+        </ul>
+    </li>
+    <li><kbd>./<b>index.css</b></kbd>:
+        <ul>
+            <li>Das <kbd>::selection</kbd>-Pseudoelement wurde erstellt und mit Bedingungen gefüllt. Dieses Pseudoelement bestimmt <i>Styles</i> für mit der linken Maustaste ausgewählte Elemente.</li>
+            <li>Die <kbd>a</kbd>-Elemente im <kbd>footer</kbd> haben die <kbd>text-decoration: none;</kbd>-Bedingung bekommen; d.h. dass die Links im <kbd>footer</kbd>-Bereich <b>keine</b> Unterlinien haben. Standarmäßig haben sie sie schon.</li>
+        </ul>
+    </li>
+    <li><kbd>./js/<b>index.js</b></kbd>: Im <kbd>./index.html</kbd> gibt es ein <kbd>span#thisyear</kbd>, welches das jetzige Jahr anzeigen soll. <br>
+    Die <kbd>footerGetYear()</kbd> rekursive <kbd>function</kbd> erfüllt dies.
+    </li>
+    <li><kbd>./<b>README.md</b></kbd>: Auf dem Stand vom 27.12.2026 gebracht und dementsprechend weitermodifiziert.</li>
+</ul>
+
 ### 25.12.2026
 
 <ul>

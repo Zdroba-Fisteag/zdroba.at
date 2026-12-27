@@ -61,6 +61,11 @@ body {
     hyphens: auto;
 }
 
+::selection {
+    background: darkolivegreen;
+    color: #fff;
+}
+
 #introh {
     width: 100vw;
     height: 50vh;
@@ -93,4 +98,8 @@ body {
     & .card-footer {
         border: 0;
     }
+}
+
+.footer a {
+    text-decoration: none;
 }
