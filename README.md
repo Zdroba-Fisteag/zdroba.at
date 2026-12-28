@@ -7,6 +7,19 @@ Was sich neues im Code getan hat: <br>
 
 ### 28.12.2026
 
+<ul>
+    <li><kbd>./<b>index.html</b></kbd>:
+        <ul>
+            <li>Es wurde im <kbd>head</kbd> ein <kbd>style</kbd>-Element addiert, damit diese styles explizit auf das <kbd>index.html</kbd> gelten.</li>
+            <li>Es wurde ein <kbd>div#kntkt</kbd> erstellt und fertiggestellt.</li>
+            <li>Im <kbd>footer</kbd> wurden die <kbd>a</kbd>-Elemente richtig gelinkt, formatiert und beschriftet.</li>
+        </ul>
+    </li>
+    <li><kbd>./<b>index.css</b></kbd>: Die Klasse <kbd>.spacedivs</kbd> kriegt den <kbd>margin: 0 !important;</kbd>. <kbd>!important</kbd> besagt, dass das Element stylistisch bei der Eigenschaft <b>gar nicht</b> manipuliert werden kann.</li>
+    <li><kbd>./html/<b>depression.html</b></kbd>: Webpage erstellt und fertiggeschrieben.</li>
+    <li><kbd>./<b>node-modules</b></kbd>: Durch <kbd>npm init</kbd> installiert. Es wurde auch danach <kbd>npm i bootstrap-icons</kbd> durchgeführt.</li>
+</ul>
+
 ### 27.12.2026
 
 <ul>
