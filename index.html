@@ -7,6 +7,30 @@
     <title>Homepage - zdroba.at</title>
     <link rel="stylesheet" href="./bootstrap-6.0.0-alpha.2-dist/css/bootstrap.css">
     <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        #kntkt a {
+            text-decoration: none;
+        }
+
+        #mainmaillink {
+            color: red;
+            transition: .5s;
+
+            &:hover {
+                color: darkred;
+            }
+        }
+
+        #iglinks a {
+            color: deeppink;
+            transition: .5s;
+
+            &:hover {
+                color: purple;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -253,6 +277,30 @@
                 </div>
             </div>
         </div>
+        <div class="spacedivs bg-muted-info fg-black" id="kntkt" data-bs-theme="light">
+            <h1>Kontakt zu mir aufnehmen</h1>
+            <hr style="border: none;">
+            <div class="card bg-white border-0 fg-black p-5 m-5">
+                <h4 style="font-size:150%"><i class="bi bi-envelope-at"></i> E-Mail: <a href="mailto:arminrafaelzdrobafisteag@gmail.com" target="_blank"
+                        id="mainmaillink">arminrafaelzdrobafisteag@gmail.com</a></h4>
+            </div>
+            <div class="card bg-white border-0 fg-black p-5 m-5" id="iglinks">
+                <h4 style="font-size:150%"><i class="bi bi-instagram"></i> Instagram: <a href="https://www.instagram.com/zdroba.at/"
+                        target="_blank">@zdroba.at</a> bzw. <a href="https://www.instagram.com/uterus.group/"
+                        target="_blank">@uterus.group</a></h4>
+            </div>
+            <hr style="border: none;">
+            <h4><i class="bi bi-info-circle-fill"></i> Informationen zur Kontaktaufnahme:</h4>
+            <h5>Sie dürfen mir alles fragen und wir können gerne über allem
+                diskutieren und debattieren. Achten Sie bitte aber auf folgenden Sachen:
+                <ol>
+                    <li>Bei den <u>E-Mails</u> nehme ich <u><i>nur</i></u> solche <u>mit genauen Fragen zu spezifischen
+                            Themenbereichen</u> ins Gespräch.</li>
+                    <li>Es werden keine Spamnachrichten angenommen.</li>
+                    <li>Bei Alltagsfragen (z.B: <q>Hey, wie geht's dir?</q>), bitte <i>nur</i> auf Social Media.</li>
+                </ol>
+            </h5>
+        </div>
         <footer class="footer bg-subtle-inverse">
             <div class="p-8 fg-white">
                 <h3>&copy; <b>Armin-Rafael ZDROBA-FISTEAG</b>; 2026-<span id="thisyear"></span></h3>
@@ -270,17 +318,17 @@
                 <h4>Weblinks</h4>
                 <hr style="border: none;">
                 <div class="btn-group w-100">
-                    <a href="javascript:void(0);" type="button"
-                        class="p-5 col-4 border-0 btn btn-solid btn-styled theme-warning fg-black">
-                        <h5 style="font-size: 150%;">Weblink</h5>
+                    <a href="./html/depression.html" type="button"
+                        class="p-5 col-4 border-0 btn btn-solid btn-styled theme-danger fg-black">
+                        <h5 style="font-size: 150%;">Depression</h5>
                     </a>
-                    <a href="javascript:void(0);" type="button"
+                    <a href="./html/frauengewalt.html" type="button"
                         class="p-5 col-4 border-0 btn btn-solid btn-styled theme-warning fg-black">
-                        <h5 style="font-size: 150%;">Weblink</h5>
+                        <h5 style="font-size: 150%;">Frauengewalt</h5>
                     </a>
-                    <a href="javascript:void(0);" type="button"
-                        class="p-5 col-4 border-0 btn btn-solid btn-styled theme-warning fg-black">
-                        <h5 style="font-size: 150%;">Weblink</h5>
+                    <a href="./html/liebe_und_romantik.html" type="button"
+                        class="p-5 col-4 border-0 btn btn-solid btn-styled theme-accent fg-black">
+                        <h5 style="font-size: 150%;">Liebe und Romantik</h5>
                     </a>
                 </div>
             </div>
@@ -294,7 +342,6 @@
                         target="_blank">@uterus.group</a></h5>
             </div>
         </footer>
-    </div>
     </div>
     <script src="./js/index.js"></script>
 </body>

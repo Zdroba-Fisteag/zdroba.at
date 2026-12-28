@@ -80,7 +80,7 @@ body {
 
 .spacedivs {
     padding: 5% !important;
-    margin: 0;
+    margin: 0 !important;
 }
 
 .card-footer {
